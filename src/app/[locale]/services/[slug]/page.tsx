@@ -6,6 +6,8 @@ import { getDictionary } from "@/i18n/get-dictionary";
 import { getCachedServices, getCachedSiteSettings } from "@/lib/cached-public-data";
 import { getLocalizedPath } from "@/i18n/routes";
 
+export const instant = false;
+
 export default async function ServiceDetailPage({
   params,
 }: {

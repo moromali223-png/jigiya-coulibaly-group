@@ -1,0 +1,8 @@
+These project-page photos are downloaded from Pexels and stored locally.
+Pexels license: https://www.pexels.com/license/
+
+project-hero.jpg — https://www.pexels.com/photo/colleagues-using-a-laptop-7212946/
+office-equipment.jpg — https://www.pexels.com/photo/tables-and-chairs-in-the-office-9300768/
+it-deployment.jpg — https://www.pexels.com/photo/17489155/
+logistics-delivery.jpg — https://www.pexels.com/photo/8989470/
+project-planning.jpg — https://www.pexels.com/photo/backview-of-an-engineer-holding-a-floor-plan-on-a-wall-8482551/

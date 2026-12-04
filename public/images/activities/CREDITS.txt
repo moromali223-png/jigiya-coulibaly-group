@@ -1,0 +1,7 @@
+These domain photos are downloaded from Pexels and stored locally.
+Pexels license: https://www.pexels.com/license/
+
+domain-commerce.jpg — https://www.pexels.com/photo/business-man-writing-on-a-paper-6169170/
+domain-technology.jpg — https://www.pexels.com/photo/engineer-holding-laptop-1181316/
+domain-logistics.jpg — https://www.pexels.com/photo/warehouse-workers-standing-in-corridor-4484073/
+domain-projects.jpg — https://www.pexels.com/photo/businesspeople-preparing-schemes-on-papers-at-table-5324973/

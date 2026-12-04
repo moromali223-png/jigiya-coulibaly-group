@@ -1,0 +1,11 @@
+These service-card photos are downloaded from Pexels and stored locally.
+Pexels license: https://www.pexels.com/license/
+
+office-supplies.jpg — https://www.pexels.com/photo/8251060/
+product-sourcing.jpg — https://www.pexels.com/photo/worker-in-a-warehouse-4483941/
+it-equipment.jpg — https://www.pexels.com/photo/17489151/
+it-maintenance.jpg — https://www.pexels.com/photo/a-woman-repairing-laptop-16385070/
+delivery-distribution.jpg — https://www.pexels.com/photo/5025635/
+service-coordination.jpg — https://www.pexels.com/photo/7693692/
+specialized-providers.jpg — https://www.pexels.com/photo/34526423/
+project-support.jpg — https://www.pexels.com/photo/10375908/

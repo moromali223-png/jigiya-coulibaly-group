@@ -1,0 +1,285 @@
+{
+  "metadata": {
+    "title": "JIGIYA COULIBALY GROUP — Solutions • Services • Innovation",
+    "description": "Groupe entrepreneurial multisectoriel au Mali : Fournitures & Commerce, Technologie & Numérique, Logistique & Services, Projets & Solutions."
+  },
+  "common": {
+    "language": "Langue",
+    "french": "Français",
+    "english": "English",
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue.",
+    "learnMore": "En savoir plus",
+    "requestInfo": "Demander des renseignements",
+    "requestQuote": "Demander un devis",
+    "contactUs": "Nous contacter",
+    "whatsappBtn": "Écrire sur WhatsApp",
+    "discoverActivities": "Découvrir nos solutions",
+    "discoverServices": "Voir nos services",
+    "submitNeedBtn": "Soumettre un besoin",
+    "allRightsReserved": "Tous droits réservés.",
+    "adminLink": "Administration"
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "activities": "Nos domaines",
+    "services": "Nos services",
+    "locate": "Localiser",
+    "projects": "Projets",
+    "clients": "Clients & Partenaires",
+    "contact": "Contact" ,
+    "legal": "Mentions légales"
+  },
+  "home": {
+    "badge": "Groupe entrepreneurial multisectoriel • Mali",
+    "ctaPrimary": "Découvrir nos activités",
+    "ctaSecondary": "Exprimer un besoin",
+    "domainsTitle": "Nos quatre domaines d'activité",
+    "domainsSubtitle": "Une structure claire pour répondre aux besoins des particuliers, entreprises, ONG et institutions.",
+    "methodBadge": "Notre démarche",
+    "methodTitle": "Comment nous transformons votre besoin en solution concrète",
+    "methodSubtitle": "JIGIYA COULIBALY GROUP ne se limite pas à vendre des produits : nous analysons, recherchons, comparons et coordonnons la solution la plus adaptée à votre budget.",
+    "steps": [
+      { "num": "01", "title": "Expression du besoin", "desc": "Vous nous exposez votre besoin en produits, équipements ou services." },
+      { "num": "02", "title": "Analyse & qualification", "desc": "Nous identifions précisément les spécifications, contraintes et priorités." },
+      { "num": "03", "title": "Recherche marché", "desc": "Nous mobilisons nos fournisseurs et recherchons les prestataires disponibles." },
+      { "num": "04", "title": "Comparaison rigoureuse", "desc": "Nous comparons les offres, prix, qualité et conditions de livraison." },
+      { "num": "05", "title": "Sélection optimale", "desc": "Nous retenons les solutions les plus fiables et adaptées." },
+      { "num": "06", "title": "Proposition adaptée", "desc": "Vous recevez une offre claire alignée sur votre besoin et votre budget." },
+      { "num": "07", "title": "Fourniture & suivi", "desc": "Nous assurons livraison, installation ou coordination avec nos compétences internes et/ou partenaires." }
+    ],
+    "modesTitle": "Nos trois modes d'intervention en toute transparence",
+    "modesSubtitle": "Nous distinguons clairement ce que nous fournissons directement, ce que nous réalisons en interne et ce que nous coordonnons avec des partenaires spécialisés.",
+    "modes": {
+      "direct_supply": {
+        "title": "Fourniture directe",
+        "desc": "Produits, consommables et équipements professionnels sélectionnés et livrés directement aux clients."
+      },
+      "direct_service": {
+        "title": "Prestations réalisées directement",
+        "desc": "Services effectivement assurés par nos compétences et moyens internes disponibles."
+      },
+      "partner_service": {
+        "title": "Prestations avec partenaires",
+        "desc": "Interventions nécessitant des fournisseurs, techniciens ou entreprises partenaires qualifiées, coordonnées et suivies par nos soins."
+      }
+    },
+    "advantagesTitle": "Pourquoi faire appel à JIGIYA COULIBALY GROUP ?",
+    "advantages": [
+      { "title": "Interlocuteur unique", "desc": "Un seul point de contact pour vos achats, recherches spécifiques et coordinations multi-prestataires." },
+      { "title": "Gain de temps & maîtrise du budget", "desc": "Nous comparons les offres du marché pour vous proposer le meilleur équilibre qualité, délai et coût." },
+      { "title": "Approche transparente", "desc": "Distinction claire entre fourniture directe, intervention interne et mobilisation de partenaires spécialisés." },
+      { "title": "Réactivité & suivi", "desc": "Accompagnement de bout en bout, de l'expression du besoin jusqu'à la livraison ou la mise en service." }
+    ],
+    "audiencesTitle": "À qui nous adressons-nous ?",
+    "audiencesSubtitle": "Des solutions adaptées à chaque profil d'organisation et de particulier.",
+    "audiences": [
+      { "title": "Particuliers", "desc": "Équipements informatiques, fournitures et recherche de solutions fiables sur mesure." },
+      { "title": "Entreprises & Professionnels", "desc": "Approvisionnement régulier, matériel de bureau, IT, logistique et coordination de prestations." },
+      { "title": "ONG & Associations", "desc": "Constitution de lots, approvisionnement terrain, distribution et suivi de projets." },
+      { "title": "Institutions publiques & privées", "desc": "Réponses structurées aux besoins d'équipement, de fourniture et de coordination." }
+    ],
+    "ctaBannerTitle": "Vous avez un projet ou un besoin spécifique ?",
+    "ctaBannerDesc": "Présentez-nous votre besoin. Notre équipe étudiera votre demande afin de vous accompagner vers une solution adaptée à vos objectifs.",
+    "ctaContactLeftTitle": "Contact et accompagnement",
+    "ctaFormCardTitle": "Parlons de votre besoin",
+    "ctaFormCardDesc": "Remplissez ce formulaire et nous reviendrons vers vous avec une proposition concrète.",
+    "editorialTag": "Présentation du groupe",
+    "editorialTitle": "Un partenaire multisectoriel orienté vers l'exécution fiable",
+    "whyUsTitle": "Pourquoi choisir JIGIYA COULIBALY GROUP ?",
+    "whyUs5": [
+      { "num": "01", "title": "Recherche de solutions adaptées", "desc": "Chaque demande est étudiée pour identifier le produit ou le service réellement adapté à votre contexte." },
+      { "num": "02", "title": "Réseau de fournisseurs et partenaires", "desc": "Nous mobilisons des fournisseurs et prestataires qualifiés pour garantir la disponibilité et la qualité." },
+      { "num": "03", "title": "Accompagnement des besoins", "desc": "Un interlocuteur unique vous conseille de l'expression du besoin jusqu'à la réception finale." },
+      { "num": "04", "title": "Coordination des prestations", "desc": "Nous pilotons les intervenants, les délais et la logistique en toute transparence." },
+      { "num": "05", "title": "Approche multisectorielle", "desc": "Fournitures, informatique, logistique et projets réunis sous une gouvernance cohérente." }
+    ],
+    "process5Title": "Un processus clair en 5 étapes",
+    "process5Subtitle": "De votre besoin initial à la livraison ou la mise en service, chaque étape est maîtrisée.",
+    "process5": [
+      { "num": "01", "title": "Expression du besoin", "desc": "Vous nous transmettez votre demande, cahier des charges ou contrainte." },
+      { "num": "02", "title": "Étude de la demande", "desc": "Nous analysons les spécifications techniques, les quantités et votre budget." },
+      { "num": "03", "title": "Recherche & proposition", "desc": "Nous comparons les offres du marché et vous soumettons la solution optimale." },
+      { "num": "04", "title": "Validation & coordination", "desc": "Après votre accord, nous mobilisons les fournisseurs et prestataires." },
+      { "num": "05", "title": "Livraison ou réalisation", "desc": "Fourniture, installation ou suivi de prestation jusqu'à complète satisfaction." }
+    ]
+  },
+  "projectsPage": {
+    "title": "Projets & Réalisations",
+    "subtitle": "Notre capacité d'accompagnement multisectoriel pour les particuliers, entreprises, ONG et institutions.",
+    "approachTitle": "Comment nous accompagnons vos projets",
+    "approachDesc": "JIGIYA COULIBALY GROUP intervient comme partenaire de coordination lorsque vos besoins dépassent l'achat standard : équipement complet de bureaux, déploiement informatique, dotations logistiques pour ONG ou pilotage multi-prestataires.",
+    "capabilitiesTitle": "Types d'interventions que nous coordonnons",
+    "capabilities": [
+      { "title": "Équipement complet de structures", "desc": "Fournitures de bureau, mobilier, postes informatiques et consommables livrés de façon coordonnée.", "domain": "fournitures-commerce" },
+      { "title": "Déploiement informatique & réseau", "desc": "Sélection du matériel, installation selon nos capacités internes et mobilisation de spécialistes.", "domain": "technologie-numerique" },
+      { "title": "Opérations d'approvisionnement & distribution", "desc": "Consolidation multi-fournisseurs, organisation des livraisons et suivi de réception.", "domain": "logistique-services" },
+      { "title": "Coordination de projets sur mesure", "desc": "Analyse du besoin, mise en concurrence des prestataires et suivi jusqu'à la mise en service.", "domain": "projets-solutions" }
+    ],
+    "transparencyNote": "Par souci de transparence, nous ne publions aucune référence client ou réalisation fictive."
+  },
+  "submitNeedPage": {
+    "title": "Soumettre un besoin",
+    "subtitle": "Décrivez votre besoin en produits, équipements ou coordination de services. Notre équipe vous répond rapidement."
+  },
+  "about": {
+    "title": "À propos de JIGIYA COULIBALY GROUP",
+    "subtitle": "Un groupe entrepreneurial multisectoriel orienté vers l'écoute du besoin et la recherche de solutions fiables.",
+    "identityTitle": "Notre identité et positionnement",
+    "missionTitle": "Notre mission",
+    "missionText": "Identifier avec précision les besoins de nos clients, rechercher les meilleures solutions sur le marché, mobiliser des fournisseurs et partenaires fiables et coordonner des prestations adaptées à chaque budget.",
+    "visionTitle": "Notre vision",
+    "visionText": "Devenir un partenaire de référence au Mali reconnu pour sa fiabilité, sa transparence opérationnelle et sa capacité à connecter les besoins aux bonnes solutions. Ensemble pour un avenir meilleur.",
+    "approachTitle": "Une approche centrée sur le client",
+    "approachText": "Chaque demande est unique. Plutôt que d'imposer une offre figée, nous analysons le contexte, comparons les options disponibles et construisons une réponse pragmatique : fourniture directe, prestation interne ou coordination avec des spécialistes.",
+    "valuesTitle": "Nos six valeurs fondamentales",
+    "values": [
+      { "title": "Professionnalisme", "desc": "Rigueur dans l'analyse des besoins, la sélection des offres et le suivi des engagements." },
+      { "title": "Innovation", "desc": "Recherche constante de solutions pratiques, modernes et adaptées aux réalités du terrain." },
+      { "title": "Qualité", "desc": "Exigence sur la conformité des produits fournis et des prestations coordonnées." },
+      { "title": "Confiance", "desc": "Transparence totale sur nos modes d'intervention et nos conditions d'exécution." },
+      { "title": "Engagement", "desc": "Implication réelle jusqu'à la satisfaction effective du client." },
+      { "title": "Partenariat", "desc": "Relations durables et équitables avec nos clients, fournisseurs et prestataires techniques." }
+    ]
+  },
+  "activities": {
+    "title": "Nos domaines d'activité",
+    "subtitle": "Quatre pôles complémentaires pour répondre aux besoins courants comme aux demandes spécifiques.",
+    "productsConcerned": "Produits & équipements concernés",
+    "servicesProposed": "Prestations proposées",
+    "interventionTerms": "Modalités d'intervention",
+    "offCatalogNote": "Vous recherchez un produit spécifique qui n'apparaît pas dans nos références habituelles ? Exposez-nous votre besoin : nous effectuons la recherche fournisseur pour vous.",
+    "catalogShowcaseTitle": "Nos familles de produits",
+    "catalogShowcaseDesc": "Découvrez les produits que nous pouvons fournir ou rechercher sur demande. Chaque demande fait l'objet d'une proposition personnalisée."
+  },
+  "services": {
+    "title": "Nos services concrets",
+    "subtitle": "Des prestations structurées par catégorie, avec une indication claire du mode d'intervention.",
+    "allCategories": "Toutes les catégories",
+    "needAddressed": "Besoin auquel il répond",
+    "itemsConcerned": "Produits ou prestations concernés",
+    "interventionModeLabel": "Mode d'intervention",
+    "modeBadges": {
+      "direct_supply": "Fourniture directe",
+      "direct_service": "Prestation directe",
+      "partner_service": "Avec partenaires"
+    },
+    "categories": {
+      "supply_procurement": "1. Fourniture et approvisionnement",
+      "specific_sourcing": "2. Recherche de produits spécifiques",
+      "it_hardware": "3. Matériel et équipements informatiques",
+      "installation_maintenance": "4. Installation et maintenance",
+      "delivery_distribution": "5. Organisation de livraison et distribution",
+      "service_coordination": "6. Coordination de prestations",
+      "specialized_providers": "7. Recherche de prestataires spécialisés",
+      "project_support": "8. Accompagnement et coordination de projets"
+    }
+  },
+  "clients": {
+    "title": "Nos clients et partenaires",
+    "subtitle": "Nous accompagnons des profils variés et construisons un réseau solide de fournisseurs et prestataires.",
+    "clientsSectionTitle": "Catégories de clients accompagnés",
+    "needsLabel": "Besoins auxquels nous répondons",
+    "categories": [
+      {
+        "key": "individual",
+        "title": "Particuliers",
+        "desc": "Accompagnement personnalisé pour l'acquisition d'équipements ou la recherche de solutions fiables.",
+        "needs": ["Achat d'ordinateurs, périphériques et accessoires", "Fournitures et équipements spécifiques", "Orientation vers des techniciens qualifiés"]
+      },
+      {
+        "key": "company",
+        "title": "Entreprises & Professionnels",
+        "desc": "Un partenaire réactif pour vos besoins quotidiens d'approvisionnement et vos projets opérationnels.",
+        "needs": ["Fournitures de bureau et consommables", "Équipement informatique et réseau", "Coordination de livraisons et sous-traitance"]
+      },
+      {
+        "key": "ngo",
+        "title": "ONG",
+        "desc": "Appui logistique, sourcing comparatif et distribution rigoureuse pour vos programmes.",
+        "needs": ["Approvisionnement multi-références sur cahier des charges", "Constitution et livraison de lots terrain", "Transparence et comparaison des offres"]
+      },
+      {
+        "key": "association",
+        "title": "Associations",
+        "desc": "Solutions adaptées aux budgets associatifs pour équiper vos bureaux et soutenir vos actions.",
+        "needs": ["Fournitures administratives et papeterie", "Matériel informatique adapté", "Organisation de prestations ponctuelles"]
+      },
+      {
+        "key": "institution",
+        "title": "Institutions publiques & privées",
+        "desc": "Réponses structurées et professionnelles aux demandes d'équipement, de fourniture et de coordination.",
+        "needs": ["Fournitures, mobilier et équipements professionnels", "Sourcing de matériels spécifiques", "Pilotage et suivi de prestations coordonnées"]
+      },
+      {
+        "key": "partner",
+        "title": "Fournisseurs & Partenaires",
+        "desc": "Collaboration commerciale et technique fondée sur le sérieux, la qualité et le respect des délais.",
+        "needs": ["Référencement de fournisseurs fiables", "Partenariats techniques spécialisés", "Coordination sur des projets conjoints"]
+      }
+    ],
+    "partnershipsTitle": "Partenariats commerciaux et techniques",
+    "partnershipsDesc": "JIGIYA COULIBALY GROUP collabore avec des fournisseurs, distributeurs, techniciens et entreprises spécialisées. Vous souhaitez proposer vos produits ou compétences pour des projets communs ?",
+    "partnershipsCta": "Proposer un partenariat"
+  },
+  "contact": {
+    "title": "Contact & Localisation",
+    "subtitle": "Exprimez votre besoin, demandez un devis ou contactez-nous directement par téléphone ou WhatsApp.",
+    "infoTitle": "Coordonnées officielles",
+    "phoneLabel": "Téléphone",
+    "whatsappLabel": "WhatsApp",
+    "emailLabel": "E-mail",
+    "addressLabel": "Siège social",
+    "hoursLabel": "Horaires d'ouverture",
+    "directionsBtn": "Obtenir un itinéraire (Google Maps)",
+    "mapTitle": "Localisation du siège",
+    "formTitle": "Formulaire de contact / Demande de devis",
+    "formDesc": "Décrivez votre besoin avec précision. Nous analysons votre demande et revenons vers vous rapidement.",
+    "requestTypeLabel": "Type de demande",
+    "requestTypes": {
+      "info": "Demande de renseignements",
+      "quote": "Demande de devis"
+    },
+    "fullNameLabel": "Nom complet *",
+    "organizationLabel": "Organisation / Entreprise (optionnel)",
+    "phoneInputLabel": "Téléphone *",
+    "emailInputLabel": "Adresse e-mail *",
+    "requesterCategoryLabel": "Catégorie du demandeur *",
+    "domainLabel": "Domaine concerné *",
+    "descriptionLabel": "Message / Description du besoin *",
+    "subjectLabel": "Sujet de votre demande *",
+    "quantityLabel": "Quantité ou volume (si applicable)",
+    "budgetLabel": "Budget estimatif (optionnel)",
+    "deadlineLabel": "Délai souhaité",
+    "attachmentLabel": "Joindre un document (URL ou via message)",
+    "submitBtn": "Envoyer la demande",
+    "submittingBtn": "Envoi en cours...",
+    "successTitle": "Demande enregistrée avec succès",
+    "successDesc": "Votre demande a bien été transmise à notre équipe. Référence :",
+    "requesterCategories": {
+      "individual": "Particulier",
+      "company": "Entreprise / Professionnel",
+      "ngo": "ONG",
+      "association": "Association",
+      "institution": "Institution publique ou privée",
+      "partner": "Fournisseur / Partenaire"
+    }
+  },
+  "legal": {
+    "title": "Mentions légales et Politique de confidentialité",
+    "subtitle": "Informations réglementaires et engagement de protection des données personnelles.",
+    "legalSectionTitle": "1. Mentions légales",
+    "publisherTitle": "Éditeur du site",
+    "hostTitle": "Hébergement",
+    "ipTitle": "Propriété intellectuelle",
+    "ipText": "L'ensemble des contenus présents sur ce site (textes, visuels, logo, structure) est la propriété de JIGIYA COULIBALY GROUP ou fait l'objet d'une autorisation d'utilisation. Toute reproduction non autorisée est interdite.",
+    "privacySectionTitle": "2. Politique de confidentialité",
+    "dataCollectedTitle": "Données collectées via le formulaire",
+    "dataCollectedText": "Les informations saisies dans le formulaire de contact (nom, organisation, téléphone, e-mail, catégorie, domaine et description du besoin) sont collectées uniquement pour analyser votre demande, préparer une proposition et vous contacter.",
+    "dataRetentionTitle": "Conservation et sécurité",
+    "dataRetentionText": "Vos données ne sont ni vendues ni cédées à des tiers commerciaux. Elles sont accessibles uniquement aux personnes habilitées de JIGIYA COULIBALY GROUP pour le traitement de votre demande.",
+    "rightsTitle": "Vos droits",
+    "rightsText": "Vous pouvez demander l'accès, la rectification ou la suppression de vos données personnelles en nous contactant à l'adresse e-mail officielle indiquée sur la page Contact."
+  }
+}
