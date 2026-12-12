@@ -9,10 +9,16 @@ const globalForDb = globalThis as unknown as {
 };
 
 function resolveDbPath(): string {
-  const configured = process.env.DATABASE_PATH || "./data/jcg.db";
-  return path.isAbsolute(configured)
-    ? configured
-    : path.join(process.cwd(), configured);
+  const configured = process.env.DATABASE_PATH;
+  if (configured) {
+    return path.isAbsolute(configured)
+      ? configured
+      : path.join(process.cwd(), configured);
+  }
+  if (process.env.VERCEL) {
+    return "/tmp/jcg.db";
+  }
+  return path.join(process.cwd(), "data", "jcg.db");
 }
 
 function initSchema(db: DatabaseSync): void {

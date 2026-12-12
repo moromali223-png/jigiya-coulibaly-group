@@ -19,7 +19,9 @@ function getSessionSecret(): string {
   if (globalForSecret.__jcgSecret) {
     return globalForSecret.__jcgSecret;
   }
-  const secretPath = path.join(process.cwd(), "data", ".session-secret");
+  const secretPath = process.env.VERCEL
+    ? "/tmp/.session-secret"
+    : path.join(process.cwd(), "data", ".session-secret");
   try {
     if (fs.existsSync(secretPath)) {
       const existing = fs.readFileSync(secretPath, "utf8").trim();
